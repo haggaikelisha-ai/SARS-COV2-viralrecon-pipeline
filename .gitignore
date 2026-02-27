@@ -1,0 +1,11 @@
+work/
+.nextflow/
+.nextflow.log*
+data/
+*.fastq
+*.fastq.gz
+*.bam
+*.bam.bai
+input/references/*.fna
+input/references/*.gff
+.DS_Store
